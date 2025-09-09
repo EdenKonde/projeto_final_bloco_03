@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import logo from "../../assets/logo.png";
 function Home() {
   return (
@@ -18,9 +19,12 @@ function Home() {
       </p>
 
       <div className="flex space-x-4">
-        <button className="bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-6 rounded-lg shadow-md transition">
-          Ver categorias
-        </button>
+        <Link
+          to="/categorias"
+          className="bg-green-500 hover:bg-green-600 text-white font-medium py-2 px-6 rounded-lg shadow-md transition"
+        >
+          Ver Categorias
+        </Link>
       </div>
     </div>
   );
