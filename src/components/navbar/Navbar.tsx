@@ -24,7 +24,12 @@ function Navbar() {
             <Link to="/categorias" className="hover:text-green-100 transition">
               Categorias
             </Link>
-            
+            <Link
+              to="/cadastrarcategoria"
+              className="hover:text-green-100 transition"
+            >
+              Cadastrar Categorias
+            </Link>
           </div>
           <div>
             <button className="bg-white text-green-600 font-medium px-4 py-1.5 rounded-md shadow hover:bg-green-100 transition">
